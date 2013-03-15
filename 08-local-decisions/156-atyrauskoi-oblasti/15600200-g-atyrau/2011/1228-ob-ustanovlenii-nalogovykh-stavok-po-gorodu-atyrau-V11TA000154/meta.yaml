@@ -16,9 +16,13 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2013-03-15
+  languages:
+  - kaz
+  - rus
 version_date:
-  kaz: 2011-12-28
-  rus: 2011-12-28
+  kaz: 2013-03-15
+  rus: 2013-03-15
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/63019/kaz/28.12.2011
-  rus: https://zan.gov.kz/client/#!/doc/63019/rus/28.12.2011
+  kaz: https://zan.gov.kz/client/#!/doc/63019/kaz/15.03.2013
+  rus: https://zan.gov.kz/client/#!/doc/63019/rus/15.03.2013
