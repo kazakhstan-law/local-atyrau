@@ -15,7 +15,10 @@ versions:
 - date: 2010-12-14
   languages:
   - kaz
+- date: 2013-03-28
+  languages:
+  - kaz
 version_date:
-  kaz: 2010-12-14
+  kaz: 2013-03-28
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/56440/kaz/14.12.2010
+  kaz: https://zan.gov.kz/client/#!/doc/56440/kaz/28.03.2013
