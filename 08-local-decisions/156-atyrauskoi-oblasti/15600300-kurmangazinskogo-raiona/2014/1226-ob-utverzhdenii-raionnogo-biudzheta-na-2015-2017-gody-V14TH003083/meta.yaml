@@ -43,10 +43,16 @@ versions:
   cause:
     code: '96042'
     key: V15TH003376
+- date: 2015-12-25
+  languages:
+  - kaz
+  cause:
+    code: '96042'
+    key: V15TH003376
 version_date:
-  rus: 2015-11-25
+  kaz: 2015-12-25
 source:
-  rus: https://zan.gov.kz/client/#!/doc/85958/rus/25.11.2015
+  kaz: https://zan.gov.kz/client/#!/doc/85958/kaz/25.12.2015
 caused_by:
   code: '96042'
   key: V15TH003376
