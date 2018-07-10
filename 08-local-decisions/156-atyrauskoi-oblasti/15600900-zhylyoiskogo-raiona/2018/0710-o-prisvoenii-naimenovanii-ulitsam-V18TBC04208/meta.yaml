@@ -1,0 +1,25 @@
+key: V18TBC04208
+akn: /akn/kz/act/2018-07-10/V18TBC04208
+act_code: '123863'
+requisite: Решение акима поселка Жана Каратон Жылыойского района Атырауской области от 10 июля 2018 года № 27. Зарегистрировано Департаментом юстиции Атырауской области 25 июля 2018 года № 4208
+title:
+  rus: О присвоении наименований улицам
+  kaz: Көшелерге атау беру туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2018-07-10
+in_force_from: 2018-07-25
+approved_by:
+- '156009003002'
+versions:
+- date: 2018-07-10
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2018-07-10
+  rus: 2018-07-10
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/123863/kaz/10.07.2018
+  rus: https://zan.gov.kz/client/#!/doc/123863/rus/10.07.2018
