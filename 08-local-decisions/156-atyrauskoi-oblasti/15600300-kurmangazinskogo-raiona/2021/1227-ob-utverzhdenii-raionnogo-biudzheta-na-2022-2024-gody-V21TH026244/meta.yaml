@@ -31,17 +31,24 @@ versions:
   cause:
     code: '169542'
     key: G22TH00164M
+- date: 2022-10-12
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '172993'
+    key: G22TH00185M
 version_date:
-  kaz: 2022-06-29
-  rus: 2022-06-29
+  kaz: 2022-10-12
+  rus: 2022-10-12
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/162727/kaz/29.06.2022
-  rus: https://zan.gov.kz/client/#!/doc/162727/rus/29.06.2022
+  kaz: https://zan.gov.kz/client/#!/doc/162727/kaz/12.10.2022
+  rus: https://zan.gov.kz/client/#!/doc/162727/rus/12.10.2022
 caused_by:
-  code: '169542'
-  key: G22TH00164M
-  requisite: Решение Курмангазинского районного маслихата Атырауской области от 29 июня 2022 года № 164-VII
+  code: '172993'
+  key: G22TH00185M
+  requisite: Решение Курмангазинского районного маслихата Атырауской области от 12 октября 2022 года № 185-VII
   title:
     rus: О внесении изменений в решение районного маслихата от 27 декабря 2021 года № 117-VІІ «Об утверждении районного бюджета на 2022-2024 годы»
     kaz: Аудандық мәслихаттың 2021 жылғы 27 желтоқсандағы № 117-VІІ «2022-2024 жылдарға арналған ауданның бюджетін бекіту туралы» шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/169542/rus
+  link: https://zan.gov.kz/client/#!/doc/172993/rus
