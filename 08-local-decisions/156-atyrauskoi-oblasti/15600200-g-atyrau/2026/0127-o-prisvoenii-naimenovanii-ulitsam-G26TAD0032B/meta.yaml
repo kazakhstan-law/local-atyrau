@@ -1,0 +1,24 @@
+key: G26TAD0032B
+akn: /akn/kz/act/2026-01-27/G26TAD0032B
+act_code: '221653'
+requisite: Решение акима Еркинкалинского сельского округа города Атырау Атырауской области от 27 января 2026 года № 32
+title:
+  rus: О присвоении наименований улицам
+  kaz: Көшелерге атау беру туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-01-27
+approved_by:
+- '156002004002'
+versions:
+- date: 2026-01-27
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-01-27
+  rus: 2026-01-27
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/221653/kaz/27.01.2026
+  rus: https://zan.gov.kz/client/#!/doc/221653/rus/27.01.2026
