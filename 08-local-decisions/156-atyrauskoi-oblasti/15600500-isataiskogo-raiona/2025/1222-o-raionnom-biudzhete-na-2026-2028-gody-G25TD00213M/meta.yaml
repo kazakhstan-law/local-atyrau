@@ -31,17 +31,24 @@ versions:
   cause:
     code: '231080'
     key: G26TD00258M
+- date: 2026-12-11
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '233428'
+    key: G26TD00005M
 version_date:
-  kaz: 2026-09-29
-  rus: 2026-09-29
+  kaz: 2026-12-11
+  rus: 2026-12-11
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/219819/kaz/29.09.2026
-  rus: https://zan.gov.kz/client/#!/doc/219819/rus/29.09.2026
+  kaz: https://zan.gov.kz/client/#!/doc/219819/kaz/11.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/219819/rus/11.12.2026
 caused_by:
-  code: '231080'
-  key: G26TD00258M
-  requisite: Решение Исатайского районного маслихата Атырауской области от 29 сентября 2026 года № 258-VIII
+  code: '233428'
+  key: G26TD00005M
+  requisite: Решение Исатайского районного маслихата Атырауской области от 11 декабря 2026 года № 5-IX
   title:
     rus: О внесении изменений в решение Исатайского районного маслихата от 22 декабря 2025 года № 213-VІIІ «О районном бюджете на 2026-2028 годы»
     kaz: Исатай аудандық мәслихатының 2025 жылғы 22 желтоқсандағы № 213-VIII «2026-2028 жылдарға арналған аудандық бюджет туралы» шешіміне өзгерістер енгізу туралы
-  link: https://zan.gov.kz/client/#!/doc/231080/rus
+  link: https://zan.gov.kz/client/#!/doc/233428/rus
